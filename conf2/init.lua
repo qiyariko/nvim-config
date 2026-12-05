@@ -3,6 +3,7 @@ require("mappings")
 require("mappings_telescope")
 
 vim.cmd( "syntax on" )
+vim.cmd( ":Ex $HOME" )
 
 vim.opt.tabstop = 4
 vim.opt.shiftwidth = 4
